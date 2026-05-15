@@ -1,0 +1,7 @@
+C:\Users\daras\OneDrive\Documents\CODE\simplecalculator\simplecalculator\bin\Debug\simplecalculator.exe.config
+C:\Users\daras\OneDrive\Documents\CODE\simplecalculator\simplecalculator\bin\Debug\simplecalculator.exe
+C:\Users\daras\OneDrive\Documents\CODE\simplecalculator\simplecalculator\bin\Debug\simplecalculator.pdb
+C:\Users\daras\OneDrive\Documents\CODE\simplecalculator\simplecalculator\obj\Debug\simplecalculator.csproj.AssemblyReference.cache
+C:\Users\daras\OneDrive\Documents\CODE\simplecalculator\simplecalculator\obj\Debug\simplecalculator.csproj.CoreCompileInputs.cache
+C:\Users\daras\OneDrive\Documents\CODE\simplecalculator\simplecalculator\obj\Debug\simplecalculator.exe
+C:\Users\daras\OneDrive\Documents\CODE\simplecalculator\simplecalculator\obj\Debug\simplecalculator.pdb
